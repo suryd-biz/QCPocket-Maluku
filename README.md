@@ -1,10 +1,8 @@
-# QC Pocket Maluku (`com.syd.qcpocket.maluku`)
+# QC Pocket Maluku
 
 Aplikasi Android *offline-first* (Kotlin + Jetpack Compose + Material 3) khusus untuk pengawasan Quality Control proyek **Pembangunan Sekolah Rakyat Tahap IIIb Provinsi Maluku-1** (TA 2026–2027, lokasi Kab. Kepulauan Aru & Kab. Maluku Tenggara).
 
-Aplikasi ini menggunakan *applicationId* terpisah sehingga dapat dipasang berdampingan dengan versi proyek NTT di perangkat yang sama.
-
-## Isi Database (`app/src/main/assets/rks_sr_maluku_master_db.json`)
+## Isi Database
 - **41 modul QC**: Umum & Persiapan (A, B), Arsitektur (D.1–D.32 lengkap), Struktur Buku C (7 bab), Struktur & Fondasi Buku 2 (Pasal 1–12), MEP (Bab 1–12).
 - **12 tabel teknis**: Kelas Paparan SNI 2847:2019, Pembongkaran Bekisting, Camber, Perkerasan Paving, Perbandingan Proctor, Baku Mutu Air Permenkes 2/2023, Support Pipa, Detektor FA, BJLS Ducting, Baja Tulangan SNI 2052:2024, Garansi, dan Interval Pengujian.
 - **48 konflik dokumen & potensi RFI** (`RFI-MLK-01` s.d. `RFI-MLK-48`) lengkap dengan tingkat prioritas, rekomendasi QC, dan PIC.
@@ -30,9 +28,7 @@ Dari 497 halaman PDF sumber, terdapat dua potongan kecil yang belum terbaca utuh
 5. Tambahkan 4 *Repository Secrets* di **Settings → Secrets and variables → Actions**:
    - `KEYSTORE_BASE64`
    - `KEYSTORE_PASSWORD`
-   - `KEY_ALIAS` (mis. `qcmaluku`)
+   - `KEY_ALIAS`
    - `KEY_PASSWORD`
 6. Buka tab **Actions → Build Signed Release APK (Maluku) → Run workflow**.
-7. Unduh file `QC-Pocket-Maluku-v1.0.x.apk` dari tab **Releases**.
-
-Workflow sudah menggunakan action modern berbasis Node.js 24 (`actions/checkout@v6`, `actions/setup-java@v5`, `gradle/actions/setup-gradle@v6`, dan `softprops/action-gh-release@v3`).
+7. Unduh file `QC-Pocket-Maluku-vx.x.x.apk` dari tab **Releases**.
